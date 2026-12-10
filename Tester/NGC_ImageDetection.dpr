@@ -15,7 +15,6 @@ uses
 
 begin
   AppData:= TAppData.Create('Light NgcTester4', '');
-  Application.MainFormOnTaskbar:= TRUE;
   AppData.CreateMainForm(TfrmTester, frmTester, asFull);
 
   { Optional: Via Autopilot, Claude can run/debug/test this program for you.
